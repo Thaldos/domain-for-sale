@@ -52,7 +52,7 @@ section{
     padding: 0;
 }
 .card-outline-primary{
-    border-color: #00c853;
+    border-color: #FF3B30;
 }
 .hero .row {
   align-items: center;
@@ -87,7 +87,7 @@ textarea.form-control {
 }
 
 .form-control:hover, .form-control:focus{
-    border-color: #00c853;
+    border-color: #FF3B30;
 }
 /*===============================================
 * Background Colors
@@ -102,7 +102,7 @@ textarea.form-control {
     background-color: #032EFF !important;
 }
 .bg-primary{
-    background-color: #00c853 !important;
+    background-color: #FF3B30 !important;
 }
 .bg-purple{
     background-color: #3d5afe;
@@ -117,7 +117,7 @@ textarea.form-control {
     background-color:#ff0080;
 }
 .bg-green{
-    background-color:#00c853;
+    background-color:#FF3B30;
 }
 .bg-red{
     background-color:#FF3B30;
@@ -154,7 +154,7 @@ textarea.form-control {
     text-decoration:none;
 }
 .text-primary {
-    color: #00c853 !important;
+    color: #FF3B30 !important;
 }
 .text-purple{
     color: #3d5afe !important;
@@ -169,7 +169,7 @@ textarea.form-control {
     color:#ff0080 !important;
 }
 .text-green{
-    color:#00c853 !important;
+    color:#FF3B30 !important;
 }
 .text-red{
     color:#FF3B30 !important;
@@ -234,7 +234,7 @@ label{
     background: rgba(255, 255, 255, 0.2) !important;
 }
 .btn-white {
-    color: #00c853;
+    color: #FF3B30;
     background-color: #fff;
     border-color: #fff;
 }
